@@ -4,6 +4,7 @@
  */
 
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { AuthProvider } from './context/AuthContext';
 import Navbar from './components/Navbar';
 import ChatBot from './components/ChatBot';
@@ -116,6 +117,9 @@ export default function App() {
 
           {/* Chatbot */}
           <ChatBot />
+
+          {/* Vercel Speed Insights */}
+          <SpeedInsights />
 
           {/* Footer */}
           <footer className="bg-black text-gray-200 pt-14 pb-8 px-4 border-t border-gray-800">

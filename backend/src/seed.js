@@ -424,7 +424,7 @@ const MOCK_QUIZZES = [
         correct: 2,
       },
     ],
-  },
+  }
 ];
 
 const importData = async () => {
@@ -497,3 +497,4 @@ if (process.argv[2] === '-d') {
 } else {
   importData();
 }
+

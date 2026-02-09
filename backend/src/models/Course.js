@@ -38,14 +38,14 @@ const courseSchema = mongoose.Schema(
     rating: {
       type: Number,
       default: 0,
-    },
+    }, 
     image: {
       type: String,
       required: true,
     },
     modules: [
       {
-        title: { type: String, required: true },
+        title: { type:String, required: true },
         duration: { type: String },
         lessons: [
           {

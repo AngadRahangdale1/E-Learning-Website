@@ -11,7 +11,7 @@ const getQuizzesByCourse = async (req, res, next) => {
     next(error);
   }
 };
-
+// middleware to handle async errors can be used to avoid try-catch in every controller:- it uses to parse json webtoken
 // @desc    Get single quiz
 // @route   GET /api/quizzes/:id
 // @access  Private

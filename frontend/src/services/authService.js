@@ -21,7 +21,7 @@ export async function loginUser(email, password) {
 
     if (!response.ok) {
       const error = await response.json();
-      throw new Error(error.message || 'Login failed');
+      throw new Error(error.message || 'Registration failed');
     }
 
     const data = await response.json();

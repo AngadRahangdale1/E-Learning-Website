@@ -1,0 +1,9 @@
+{
+  "name": "elearn-root",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "echo 'Please use separate terminals for backend and frontend'",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev"
+  }
+}
